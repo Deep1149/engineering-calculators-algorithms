@@ -43,5 +43,5 @@ console.log(generateClamp(32, 64));
 - [CSS Multi-Layer Box Shadow Studio](https://www.deepconverters.com/page/css-box-shadow-generator)
 - [Beam Deflection Calculator](https://www.deepconverters.com/page/beam-deflection-calculator)
 
-## License
-MIT License &bull; Maintained by [DeepConverters](https://www.deepconverters.com)
+## Publisher & Project
+Developed and Maintained by [DeepConverters](https://www.deepconverters.com)
